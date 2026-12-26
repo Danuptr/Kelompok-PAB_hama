@@ -1,0 +1,238 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Warm Culinary Material 3 Theme with Poppins Typography -->
+    <style name="Theme.Uaskel3" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="fontFamily">@font/poppins_regular</item>
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_primary_container</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        <item name="colorSecondaryContainer">@color/primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/primary</item>
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/on_error</item>
+        <item name="colorErrorContainer">@color/error_container</item>
+        <item name="colorOnErrorContainer">@color/on_error_container</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorOnBackground">@color/on_surface</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/surface_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/surface_low</item>
+        <item name="colorSurfaceContainer">@color/surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/surface_high</item>
+        <item name="colorSurfaceContainerHighest">@color/surface_highest</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorOutlineVariant">@color/outline_variant</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="shapeAppearanceCornerSmall">@style/Shape.Uaskel3</item>
+        <item name="shapeAppearanceCornerMedium">@style/Shape.Uaskel3</item>
+        <item name="shapeAppearanceCornerLarge">@style/Shape.Uaskel3.Large</item>
+        <item name="materialCardViewStyle">@style/Widget.Uaskel3.Card</item>
+        <item name="materialButtonStyle">@style/Widget.Uaskel3.Button</item>
+        <item name="textInputStyle">@style/Widget.Uaskel3.TextInput</item>
+        <item name="toolbarStyle">@style/Widget.Uaskel3.Toolbar</item>
+        <item name="bottomNavigationStyle">@style/Widget.Uaskel3.BottomNav</item>
+        <item name="floatingActionButtonStyle">@style/Widget.Uaskel3.Fab</item>
+        <item name="chipStyle">@style/Widget.Uaskel3.Chip</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Uaskel3.Dialog</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="ThemeOverlay.Uaskel3.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurfaceContainerHigh">@color/surface_lowest</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/Shape.Uaskel3.Large</item>
+    </style>
+
+    <style name="Shape.Uaskel3" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">14dp</item>
+    </style>
+
+    <style name="Shape.Uaskel3.Large">
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <style name="Widget.Uaskel3.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/surface_lowest</item>
+        <item name="strokeColor">@color/outline_variant</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardCornerRadius">16dp</item>
+    </style>
+
+    <style name="Widget.Uaskel3.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">26dp</item>
+        <item name="android:minHeight">50dp</item>
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="elevation">2dp</item>
+    </style>
+
+    <style name="Widget.Uaskel3.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">26dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="strokeColor">@color/outline_variant</item>
+        <item name="strokeWidth">1.2dp</item>
+    </style>
+
+    <style name="Widget.Uaskel3.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="cornerRadius">20dp</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+    </style>
+
+    <style name="Widget.Uaskel3.Button.Danger" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">26dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:textColor">@color/error</item>
+        <item name="strokeColor">@color/error</item>
+        <item name="iconTint">@color/error</item>
+    </style>
+
+    <!-- Tombol pintasan seragam: solid Charcoal-Espresso + ikon Warm Gold + teks putih -->
+    <style name="Widget.Uaskel3.Action" parent="Widget.Material3.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_margin">5dp</item>
+        <item name="android:minHeight">78dp</item>
+        <item name="android:paddingStart">6dp</item>
+        <item name="android:paddingEnd">6dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:textSize">11.5sp</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="android:maxLines">1</item>
+        <item name="cornerRadius">18dp</item>
+        <item name="iconGravity">top</item>
+        <item name="iconPadding">6dp</item>
+        <item name="iconSize">24dp</item>
+        <item name="backgroundTint">#7A4B3A</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="iconTint">#FCD34D</item>
+        <item name="elevation">2dp</item>
+    </style>
+
+    <style name="Widget.Uaskel3.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="boxBackgroundColor">@color/surface_lowest</item>
+        <item name="boxStrokeColor">@color/primary</item>
+    </style>
+
+    <style name="Widget.Uaskel3.TextInput.Dropdown" parent="Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="boxBackgroundColor">@color/surface_lowest</item>
+    </style>
+
+    <style name="Widget.Uaskel3.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/surface</item>
+        <item name="titleTextAppearance">@style/Text.Headline</item>
+        <item name="titleTextColor">@color/on_surface</item>
+    </style>
+
+    <style name="Widget.Uaskel3.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/surface_lowest</item>
+        <item name="backgroundTint">@color/surface_lowest</item>
+        <item name="elevation">8dp</item>
+        <item name="itemIconTint">@color/nav_item</item>
+        <item name="itemTextColor">@color/nav_item</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.Uaskel3.NavIndicator</item>
+        <item name="itemTextAppearanceActive">@style/Text.LabelMd</item>
+        <item name="itemTextAppearanceInactive">@style/Text.LabelMd</item>
+    </style>
+
+    <style name="Widget.Uaskel3.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/primary_container</item>
+    </style>
+
+    <style name="Widget.Uaskel3.Fab" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="tint">@color/on_primary</item>
+        <item name="elevation">4dp</item>
+        <item name="shapeAppearanceOverlay">@style/Shape.Uaskel3.Large</item>
+    </style>
+
+    <style name="Widget.Uaskel3.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipCornerRadius">20dp</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="chipBackgroundColor">@color/chip_bg</item>
+        <item name="chipStrokeColor">@color/outline_variant</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="checkedIconTint">@color/on_primary</item>
+    </style>
+
+    <!-- Tipografi Poppins -->
+    <style name="Text.Headline" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">@font/poppins_bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style>
+
+    <style name="Text.HeadlineLg" parent="Text.Headline">
+        <item name="android:textSize">23sp</item>
+    </style>
+
+    <style name="Text.Title" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">15.5sp</item>
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style>
+
+    <style name="Text.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">13.5sp</item>
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style>
+
+    <style name="Text.BodySm" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="android:textColor">@color/on_surface_variant</item>
+    </style>
+
+    <style name="Text.LabelMd" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">11.5sp</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+    </style>
+
+    <style name="Text.Section" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textSize">12.5sp</item>
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:textColor">@color/on_surface_variant</item>
+    </style>
+
+    <style name="Text.Money" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/poppins_bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style>
+
+    <style name="Text.MoneyLg" parent="Text.Money">
+        <item name="android:textSize">26sp</item>
+    </style>
+
+    <style name="Tag" parent="">
+        <item name="android:background">@drawable/bg_tag</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">4dp</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:textColor">@color/on_primary_container</item>
+    </style>
+</resources>
